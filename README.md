@@ -8,7 +8,6 @@ optimizing and deploying visual recognition and retrieval models.
 It brings together deep metric learning, foundation models and
 efficient deployment in a unified workflow.
 
-Developed by [AIPractix](https://aipractix.com).
 
 ## Try it
 
@@ -59,4 +58,4 @@ Each row queries the remaining rows. Ties select the earliest row. Singleton ide
 
 Run `python -m unittest discover -s tests`. The package and CLI are under development. A distribution license has yet to be selected.
 
-Maintained by [AIPractix](https://aipractix.com).
+Developed by [AIPractix](https://aipractix.com).
