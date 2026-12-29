@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "featflow"
+version = "0.1.0.dev0"
+description = "Evaluate visual embeddings across training and deployment runtimes"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+authors = [{name = "AIPractix"}]
+
+[project.scripts]
+featflow = "featflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
