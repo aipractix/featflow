@@ -1,8 +1,14 @@
 # FeatFlow
 
-**Deep metric learning, from training to deployment.**
+**Visual Recognition and Retrieval, from Training to Deployment.**
 
-Will your exported model still retrieve the same items? FeatFlow compares visual embeddings from two runs on the same images. The first developer preview focuses on retrieval quality after export.
+FeatFlow is an open-source framework for building, evaluating,
+optimizing and deploying visual recognition and retrieval models.
+
+It brings together deep metric learning, foundation models and
+efficient deployment in a unified workflow.
+
+Developed by [AIPractix](https://aipractix.com).
 
 ## Try it
 
