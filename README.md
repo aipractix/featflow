@@ -8,6 +8,24 @@ FeatFlow is a Python toolkit for visual recognition and retrieval, developed by 
 
 **Developer preview** · The current release compares embeddings from two model runs. Training, fine-tuning, and model export are on the [roadmap](#roadmap).
 
+## Research and Experiments
+
+We are interested in exploring practical questions in visual recognition and retrieval.
+
+- How well do foundation models generalize to fine-grained recognition tasks?
+- When does domain-specific training outperform pretrained representations?
+- How much labeled data is required for effective adaptation?
+- Can lightweight models approach the accuracy of larger foundation models?
+- How does quantization affect embedding consistency and retrieval accuracy?
+
+Experimental results, training recipes, and reproducible benchmarks will be published as they become available.
+
+### First planned experiment — Eyewear verification
+
+Can a model recognize the same pair of glasses across viewpoints while distinguishing similar frames worn by the same person?
+
+We plan to compare a ResNet50 baseline, frozen DINOv3 features, and DINOv3 fine-tuned with ArcFace. We will hold out frame identities, report false matches and false rejections by scenario, and measure inference latency on the same hardware.
+
 ## Quick start
 
 Use Python 3.10 or later. From a fresh virtual environment, run
@@ -113,15 +131,6 @@ flowchart TD
 - [ ] Measure latency, throughput, memory, and accuracy after quantization
 - [ ] Benchmark TensorRT and ncnn on target hardware
 - [ ] Explore multimodal retrieval, reranking, and knowledge distillation
-
-## Research questions
-
-- When do frozen visual features outperform a model trained on domain-specific data?
-- How many images per identity make fine-tuning worthwhile?
-- Can local features distinguish similar products across viewpoints without relying on the background?
-- How small can a model get before its retrieval ranking changes materially?
-
-For each experiment, we aim to publish the dataset split, training configuration, evaluation protocol, hardware, and failure cases where sharing is permitted.
 
 ## Development
 
