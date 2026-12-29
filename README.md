@@ -129,7 +129,7 @@ flowchart TD
 - [ ] Add Recall@K, mAP, and verification metrics at fixed false match rates
 - [ ] Export to ONNX and validate retrieval quality with ONNX Runtime
 - [ ] Measure latency, throughput, memory, and accuracy after quantization
-- [ ] Benchmark TensorRT and ncnn on target hardware
+- [ ] Benchmark selected inference runtimes (e.g., OpenVINO, TensorRT, ncnn) on target hardware
 - [ ] Explore multimodal retrieval, reranking, and knowledge distillation
 
 ## Development
