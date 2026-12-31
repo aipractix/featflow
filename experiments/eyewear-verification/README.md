@@ -115,6 +115,10 @@ E03 stopped after 22 completed epochs. Its final potential is unknown. The origi
 run is E02a in the sweep. E04c selects best.pt by Recall@1. Its lowest EER was 2.004% at
 epoch 66, while the highest TAR at FMR 0.1% came at epoch 80.
 
+![E04c training loss and validation Recall@1 over 80 epochs. Recall peaked at 80.88% at epoch 68.](results/e04c_training.svg)
+
+Training loss fell from 4.66 at epoch 68 to 4.49 at epoch 80. Validation Recall@1 moved from 80.88% to 80.66% over the same period.
+
 ### What changed?
 
 - With a 30-epoch schedule, switching to a proxy initialization standard deviation of 0.01 coincided with a 48.50 percentage point gain in Recall@1. Repeat across seeds before generalizing this effect.

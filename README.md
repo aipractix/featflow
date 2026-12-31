@@ -28,6 +28,8 @@ We are interested in exploring practical questions in visual recognition and ret
 24.98% Recall@1 with default ArcFace centers and 73.48% with `proxy_init_std: 0.01`.
 The 80-epoch run peaked at 80.88% on epoch 68. See the [training recipes and validation curves](experiments/eyewear-verification/E04.md).
 
+![E04c training loss and validation Recall@1 over 80 epochs. Recall peaked at 80.88% at epoch 68.](experiments/eyewear-verification/results/e04c_training.svg)
+
 See the [experiment index](experiments/README.md) for the protocol and contribution template.
 
 ## Quick start
