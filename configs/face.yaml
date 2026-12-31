@@ -1,0 +1,12 @@
+train: datasets/face/train
+valid: datasets/face/valid
+output: runs/face_r18
+backbone: iresnet18
+embedding_size: 512
+imgsz: [112, 112]
+loss: arcface
+batch: 128
+epochs: 30
+amp: true
+device: auto
+workers: 4

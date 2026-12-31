@@ -1,4 +1,5 @@
 """Visual embedding evaluation."""
 from .evaluation import compare
 
-__all__ = ["compare"]
+from .retrieval import retrieve
+__all__ = ["compare", "retrieve"]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 445" font-family="sans-serif" font-size="16" fill="#334155"><title>Eyewear validation Recall@1</title><rect width="960" height="445" fill="#f8fafc" rx="18"/><text x="34" y="42" font-weight="bold" font-size="24">Recall@1 on 5,000 validation images</text>
+<path d="M80 385H880" stroke="#cbd5e1"/><text x="66" y="390" text-anchor="end">0%</text>
+<path d="M80 321H880" stroke="#cbd5e1"/><text x="66" y="326" text-anchor="end">20%</text>
+<path d="M80 257H880" stroke="#cbd5e1"/><text x="66" y="262" text-anchor="end">40%</text>
+<path d="M80 193H880" stroke="#cbd5e1"/><text x="66" y="198" text-anchor="end">60%</text>
+<path d="M80 129H880" stroke="#cbd5e1"/><text x="66" y="134" text-anchor="end">80%</text>
+<text x="80" y="412" text-anchor="middle">0</text>
+<text x="180" y="412" text-anchor="middle">10</text>
+<text x="280" y="412" text-anchor="middle">20</text>
+<text x="380" y="412" text-anchor="middle">30</text>
+<text x="480" y="412" text-anchor="middle">40</text>
+<text x="580" y="412" text-anchor="middle">50</text>
+<text x="680" y="412" text-anchor="middle">60</text>
+<text x="780" y="412" text-anchor="middle">70</text>
+<text x="880" y="412" text-anchor="middle">80</text>
+<text x="480" y="437" text-anchor="middle">Epoch</text>
+<path stroke="#9a4214" stroke-width="4" d="M80 79h32"/><text x="122" y="84">E04a · Default</text><polyline fill="none" stroke="#9a4214" stroke-width="3" points="100,344.936 120,329.512 140,319.848 160,314.920 180,314.024 200,312.552 220,310.120 240,308.520 260,307.368 280,306.216 300,306.088 320,305.192 340,305.384 360,305.384 380,305.064"/>
+<circle cx="380" cy="305.064" r="5" fill="#9a4214"/><text x="390" y="295.064" fill="#9a4214" font-weight="bold">24.98%</text>
+<path stroke="#3855af" stroke-width="4" d="M325 79h32"/><text x="367" y="84">E04b · std 0.01</text><polyline fill="none" stroke="#3855af" stroke-width="3" points="100,307.752 120,219.112 140,191.464 160,179.368 180,171.112 200,165.544 220,160.616 240,156.072 260,154.408 280,151.784 300,151.272 320,150.696 340,150.120 360,150.120 380,149.864"/>
+<circle cx="380" cy="149.864" r="5" fill="#3855af"/><text x="390" y="139.864" fill="#3855af" font-weight="bold">73.48%</text>
+<path stroke="#00745f" stroke-width="4" d="M570 79h32"/><text x="612" y="84">E04c · std 0.01, 80 epochs</text><polyline fill="none" stroke="#00745f" stroke-width="3" points="100,330.600 120,241.256 140,201.960 160,183.976 180,173.800 200,166.504 220,160.168 240,154.984 260,151.848 280,147.496 300,145.320 320,142.760 340,140.584 360,138.472 380,137.320 400,135.976 420,135.016 440,134.440 460,132.968 480,132.648 500,131.624 520,129.960 540,131.048 560,129.192 580,129.192 600,128.488 620,128.552 640,127.336 660,128.488 680,127.592 700,127.016 720,127.208 740,127.016 760,126.184 780,126.504 800,127.272 820,126.504 840,126.312 860,126.952 880,126.888"/>
+<circle cx="760" cy="126.18400000000003" r="5" fill="#00745f"/><text x="770" y="116.18400000000003" fill="#00745f" font-weight="bold">80.88%</text>
+</svg>

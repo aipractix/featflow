@@ -1,0 +1,28 @@
+# Starting recipe, not tuned. For many identities, not merely many images.
+train: datasets/face/train
+valid: datasets/face/valid
+output: runs/face_partial_fc
+backbone: iresnet50
+embedding_size: 512
+imgsz: [112, 112]
+pretrained: false
+iresnet_init: kaiming
+loss: arcface
+margin: 28.6
+scale: 64
+optimizer: sgd
+lr: 0.02
+weight_decay: 0.0005
+batch: 32
+accumulate: 2
+epochs: 30
+schedule_epochs: 30
+scheduler: cosine
+warmup_epochs: 2
+min_lr_ratio: 0.01
+grad_clip: 5.0
+partial_fc: true
+sample_rate: 0.1
+device: auto
+amp: true
+workers: 4

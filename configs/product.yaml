@@ -1,0 +1,14 @@
+train: datasets/product/train
+valid: datasets/product/valid
+output: runs/product_resnet
+backbone: resnet18
+pretrained: false
+embedding_size: 256
+imgsz: [224, 224]
+loss: arcface_triplet
+m_per_class: 4
+batch: 64
+epochs: 30
+amp: true
+device: auto
+workers: 4

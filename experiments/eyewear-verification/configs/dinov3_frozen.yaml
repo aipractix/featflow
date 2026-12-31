@@ -1,0 +1,8 @@
+model: vit_small_patch16_dinov3.lvd1689m
+pooling: token
+embedding_dim: 384
+protocol: resnet50_arcface.yaml
+output: runs/glasses_dinov3_frozen
+batch: 32
+workers: 0
+device: auto

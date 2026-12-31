@@ -1,0 +1,85 @@
+train: datasets/glasses/train
+valid: datasets/glasses/valid
+
+output: runs/eyewear/e04b_init001
+
+dataset_layout: grouped
+
+# Model
+backbone: finetune_dinov3_vits16_cls
+pretrained: true
+embedding_size: 256
+imgsz: [128, 256]
+
+weights: ''
+resume: ''
+
+# Identity loss
+loss: arcface
+proxy_init_std: 0.01
+margin: 28.6
+scale: 64
+
+# Auxiliary heads
+auxiliary_heads:
+  glasses_type:
+    type: classification
+    source: group
+    classes: [normal, smart]
+    loss: cross_entropy
+    weight: 0.5
+    balanced: true
+    hidden: 128
+    dropout: 0.2
+
+# Training
+optimizer: adamw
+lr: 0.0003
+backbone_lr: 0.00001
+weight_decay: 0.0005
+
+batch: 32
+accumulate: 4
+epochs: 30
+
+# Scheduler
+scheduler: cosine
+schedule_epochs: 30
+warmup_epochs: 3
+min_lr_ratio: 0.01
+grad_clip: 5.0
+
+# Partial FC
+partial_fc: false
+sample_rate: 1.0
+
+# Augmentation
+hflip: 0.5
+color_jitter: 0.2
+
+degrees: 15
+translate: 0.05
+scale_range: [0.85, 1.1]
+affine_p: 0.8
+
+perspective: 0.15
+perspective_p: 0.3
+
+blur_p: 0.15
+erase_p: 0.0
+
+# Hardware
+device: auto
+amp: true
+workers: 4
+seed: 65
+
+# Validation
+val_max_images: 5000
+val_pairs: 100000
+aux_val_max_images: 0
+
+val_every: 2
+require_disjoint_ids: true
+
+best_metric: recall@1
